@@ -15,13 +15,24 @@ Open **UniBuds.exe** to start. No installer is required. The executable is unsig
 | Control | Action |
 | --- | --- |
 | Click the tray icon | Open the player in the bottom-right corner |
-| Click the cover | Open YouTube Music in your default browser |
+| Click the small button on the cover | Choose a music service |
+| Click the cover | Open the selected service in your default browser |
 | Drag or click the timeline | Seek within the track |
 | Scroll over the player | Adjust Windows output volume |
 | Click the language button | Choose English, Русский, Deutsch, Español or Français |
 | Right-click the tray icon | Manage battery alerts, game mode and start at sign-in |
 
 Artwork, playback buttons and seeking depend on the active Windows media session.
+
+## Music services
+
+<img src="screenshots/services.png" width="245" alt="Music service menu with automatic detection, seven services and a custom link">
+
+**Automatic** follows the playing Windows media session. In a supported browser, UniBuds can recognize a service from a visible window title. If a background tab hides the service name, UniBuds keeps the last match. The initial fallback is YouTube Music.
+
+Click the small button on the cover or right-click the tray icon and choose **Music service**. Pick YouTube Music, Spotify, Yandex Music, Apple Music, VK Music, SoundCloud, Deezer or a custom HTTPS link. A manual choice stays selected until you change it. Playback buttons still control the active player.
+
+The app keeps your service preference, last match and any selected custom link locally. It does not store song titles or window captions. Use a public link without credentials or access tokens.
 
 ## Battery alerts
 
@@ -39,7 +50,13 @@ Separate earbud and case readings depend on the headset. When available, the cas
 2. Подключи наушники по Bluetooth. Если подключено несколько комплектов, выбери нужный для вывода звука в Windows.
 3. Нажми на значок UniBuds рядом с часами. Если его не видно, раскрой скрытые значки. В правом верхнем углу плеера выбери **RU**.
 
-Нажатие на обложку открывает YouTube Music в браузере по умолчанию. Чтобы перемотать трек, нажми на шкалу или перетащи ползунок. Колесо мыши над плеером меняет громкость Windows.
+Нажми маленькую кнопку в углу обложки или выбери **Музыкальный сервис** в меню значка в трее. Нажатие на саму обложку откроет выбранный сервис в браузере по умолчанию. Чтобы перемотать трек, нажми на шкалу или перетащи ползунок. Колесо мыши над плеером меняет громкость Windows.
+
+<img src="screenshots/services-ru.png" width="245" alt="Выбор музыкального сервиса и автоматическое определение">
+
+В режиме **Автоматически** UniBuds использует данные плеера Windows и заголовок видимого окна браузера. Если сервис распознать не удалось, сохраняется последний найденный вариант. До первого распознавания открывается YouTube Music. Выбор вручную остаётся в силе до следующего изменения. Кнопки воспроизведения продолжают управлять активным плеером.
+
+Настройки и своя HTTPS-ссылка сохраняются на этом компьютере. Используй публичную ссылку без паролей и ключей доступа. Названия треков и заголовки окон в файл не записываются.
 
 Раздельный заряд наушников и заряд кейса доступны, если устройство их передаёт. Процент кейса можно посмотреть в меню значка. После отключения остаются последние известные показания. На снимках показаны демонстрационные данные.
 
